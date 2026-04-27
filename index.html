@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="An unofficial countdown to Microsoft Build 2026 in San Francisco and online."
+    >
+    <meta name="theme-color" content="#050b07">
+    <title>Microsoft Build 2026 Countdown</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="shell" aria-labelledby="page-title">
+      <section class="hero" aria-label="Microsoft Build 2026 countdown">
+        <div class="background-grid" aria-hidden="true">
+          <span class="dot-field dot-field-a"></span>
+          <span class="dot-field dot-field-b"></span>
+          <span class="dot-field dot-field-c"></span>
+          <span class="pixel-stack pixel-stack-left"></span>
+          <span class="pixel-stack pixel-stack-right"></span>
+        </div>
+
+        <div class="topbar" aria-label="Page context">
+          <a class="brand" href="https://build.microsoft.com/" rel="noreferrer" target="_blank" aria-label="Open Microsoft Build website">
+            <span class="brand-mark" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </span>
+            <span>Microsoft Build</span>
+          </a>
+          <span class="badge">Unofficial countdown</span>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">San Francisco and online</p>
+
+          <h1 id="page-title" class="build-logo" aria-label="Build">
+            <span>B</span><span>U</span><span>I</span><span>L</span><span>D</span>
+          </h1>
+
+          <p class="shipping">Now shipping:</p>
+          <p class="event-name">Microsoft Build 2026</p>
+
+          <div class="date-chip" aria-label="Event date">
+            <span>June 2-3, 2026</span>
+            <span>Pacific time</span>
+          </div>
+
+          <section class="countdown" aria-label="Countdown to June 2, 2026 at 8:00 AM Pacific time">
+            <div class="countdown-card">
+              <span class="countdown-value" data-countdown-part="days">--</span>
+              <span class="countdown-label">Days</span>
+            </div>
+            <div class="countdown-card">
+              <span class="countdown-value" data-countdown-part="hours">--</span>
+              <span class="countdown-label">Hours</span>
+            </div>
+            <div class="countdown-card">
+              <span class="countdown-value" data-countdown-part="minutes">--</span>
+              <span class="countdown-label">Minutes</span>
+            </div>
+            <div class="countdown-card">
+              <span class="countdown-value" data-countdown-part="seconds">--</span>
+              <span class="countdown-label">Seconds</span>
+            </div>
+          </section>
+
+          <p class="status" data-status aria-live="polite">Counting down to June 2, 2026 at 8:00 AM PDT.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
